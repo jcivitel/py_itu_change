@@ -6,7 +6,7 @@ beautifulsoup4==4.15.0
 black==26.10.1
 bs4==0.0.2
 certifi==2026.11.20
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
 click==8.5.1
 colorama==0.4.6
 frozenlist==1.8.0
